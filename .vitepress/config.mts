@@ -45,6 +45,7 @@ export default defineConfig({
         items: [
           { text: 'Overview', link: 'engine' },
           { text: 'Contributing', link: 'engine/contributing' },
+          { text: 'Logging', link: 'engine/logging' },
         ]
       },
       {
